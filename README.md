@@ -1,4 +1,4 @@
-# Number Guessing Game 🎯
+# Number Guessing Game 
 
 A simple, interactive command-line game developed using Python where the user tries to guess a randomly generated number between 1 and 100.
 
